@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <style>
+ .box{
+    display: flex;
+    justify-content: center;    
+    margin-bottom: 5px;
+}
+
+.box1{
+    height: 50px;
+    width: 100px;
+    border: 1px solid black;
+    font-weight: bolder;
+    font-size: 20px;
+    display: flex;              
+    justify-content: center;    
+    align-items: center;
+    border-radius: 10px;        
+    margin: 3px;
+   
+}
+
+.box2{
+    height: 40px;
+    width: 402px;
+    border: 1px solid black;
+    margin: 0 auto 10px auto;   
+    display: flex;
+    justify-content: flex-end;  
+    align-items: center;
+    padding: 0 10px;
+    border-radius: 10px;        
+    font-size: 20px;
+    font-weight: bold;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;    
+    align-items: center;       
+    height: 100vh;             
+}
+.box1:hover{
+    background-color: grey;
+}
+
+    </style>
+</head>
+<body>
+    <div class="box2" id="field"></div>
+    <div >
+           <div class="box">
+            <button class="box1" >AC</button>
+            <button class="box1" >X</button>
+            <button class="box1" >%</button>
+            <button class="box1" >/</button>
+        </div>
+        <div class="box">
+            <button class="box1" >7</button>
+            <button class="box1" >8</button>
+            <button class="box1">9</button>
+            <button class="box1" >*</button>
+        </div>
+        <div class="box">
+            <button class="box1">4</button>
+            <button class="box1">5</button>
+            <button class="box1" >6</button>
+            <button class="box1" >-</button>
+        </div>
+        
+        <div class="box">
+            <button class="box1">1</button>
+            <button class="box1">2</button>
+            <button class="box1" >3</button>
+            <button class="box1" >+</button>
+        </div>
+        <div class="box">
+            <button class="box1" >00</button>
+            <button class="box1" >0</button>
+            <button class="box1" >.</button>
+            <button class="box1" >=</button>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
